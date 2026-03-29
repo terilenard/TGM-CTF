@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writeups — TGM-CTF</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="../index.html" class="nav-brand">
+    <span class="bracket">[</span>TGM<span class="accent">-CTF</span><span class="bracket">]</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html#about">About</a></li>
+    <li><a href="../index.html#achievements">Achievements</a></li>
+    <li><a href="../index.html#team">Team</a></li>
+    <li><a href="index.html" class="active">Writeups</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="scanlines"></div>
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="breadcrumb-sep">/</span>
+      <span>Writeups</span>
+    </div>
+    <h1 class="page-title">Writeups</h1>
+    <p class="page-sub">Technical breakdowns of challenges we've solved.</p>
+  </div>
+</header>
+
+<!-- WRITEUPS LIST -->
+<main class="section">
+  <div class="container">
+
+    <!-- Filter bar -->
+    <div class="filter-bar">
+      <input class="filter-search" type="search" placeholder="Search writeups..." aria-label="Search" />
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pwn">PWN</button>
+      <button class="filter-btn" data-filter="web">WEB</button>
+      <button class="filter-btn" data-filter="crypto">CRYPTO</button>
+      <button class="filter-btn" data-filter="rev">REV</button>
+      <button class="filter-btn" data-filter="forensics">FORENSICS</button>
+      <button class="filter-btn" data-filter="misc">MISC</button>
+    </div>
+
+    <!-- Cards -->
+    <div class="writeup-grid-full">
+
+      <a href="ret2libc-aslr-bypass.html" class="writeup-card-full" data-cat="pwn">
+        <div class="writeup-meta">
+          <span class="writeup-cat cat-pwn">PWN</span>
+          <span class="writeup-date">Mar 2025</span>
+        </div>
+        <h3>ret2libc with ASLR bypass</h3>
+        <p>Full exploitation chain using format string leak to defeat ASLR, then ret2libc for shell.</p>
+        <div class="writeup-ctf">picoCTF 2025 &mdash; 500 pts</div>
+      </a>
+
+
+    </div>
+
+    <div class="no-results" style="display:none;">
+      <p>[ 0 results ]</p>
+      <p>No writeups match your search.</p>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p><span class="bracket">[</span>TGM<span class="accent">-CTF</span><span class="bracket">]</span> &mdash; <span class="accent">root@tgm-ctf:~#</span> _</p>
+  <p class="footer-sub">Breaking things since day one.</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

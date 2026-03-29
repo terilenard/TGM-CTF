@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TGM-CTF</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="index.html" class="nav-brand">
+    <span class="bracket">[</span>TGM<span class="accent">-CTF</span><span class="bracket">]</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="writeups/">Writeups</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="scanlines"></div>
+
+  <!-- Left column: terminal -->
+  <div class="hero-terminal">
+    <div class="terminal-bar">
+      <span class="dot r"></span>
+      <span class="dot y"></span>
+      <span class="dot g"></span>
+      <span class="terminal-title">tgm@ctf:~$</span>
+    </div>
+    <div class="terminal-body" id="terminal-body"></div>
+  </div>
+
+  <!-- Right column: team name + content -->
+  <div class="hero-content">
+    <p class="hero-pre">// Capture The Flag Team</p>
+    <h1 class="hero-title">TGM<span class="accent">-CTF</span></h1>
+    <p class="hero-sub">We break things to understand them.</p>
+    <div class="hero-cta">
+      <a href="#about" class="btn btn-primary">Explore</a>
+      <a href="writeups/" class="btn btn-outline">Read Writeups</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-value" data-target="42">0</span>
+        <span class="stat-label">CTFs Played</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" data-target="17">0</span>
+        <span class="stat-label">Top 10 Finishes</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" data-target="8">0</span>
+        <span class="stat-label">Members</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title"><span class="accent">01.</span> About Us</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>TGM-CTF is a competitive cybersecurity team dedicated to solving Capture The Flag challenges
+           across the globe. We specialize in offensive security, reverse engineering, cryptography,
+           and web exploitation.</p>
+        <p>Founded by a group of passionate hackers, our mission is simple: understand systems deeply
+           enough to break them, then share what we learn.</p>
+        <div class="tag-cloud">
+          <span class="tag">Pwn</span>
+          <span class="tag">Rev</span>
+          <span class="tag">Web</span>
+          <span class="tag">Crypto</span>
+          <span class="tag">Forensics</span>
+          <span class="tag">OSINT</span>
+          <span class="tag">Misc</span>
+          <span class="tag">Cloud</span>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="card-icon">&#128272;</div>
+        <h3>Our Philosophy</h3>
+        <p>Every vulnerability tells a story. We chase those stories, document them, and give back
+           to the community through detailed writeups and open-source tools.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section section-dark">
+  <div class="container">
+    <h2 class="section-title"><span class="accent">02.</span> Achievements</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2025</span>
+          <h3>picoCTF 2025</h3>
+          <p>Ranked <span class="accent">#12</span> globally. Solved all pwn challenges.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2025</span>
+          <h3>DEFCON CTF Qualifier</h3>
+          <p>Advanced to finals for the first time. <span class="accent">Top 50</span> worldwide.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2024</span>
+          <h3>CTFtime Rating</h3>
+          <p>Achieved <span class="accent">top 100</span> on CTFtime annual ranking.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2024</span>
+          <h3>HTB University CTF</h3>
+          <p><span class="accent">1st place</span> in the university division.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section">
+  <div class="container">
+    <h2 class="section-title"><span class="accent">03.</span> The Team</h2>
+    <div class="team-grid">
+      <div class="member-card">
+        <div class="member-avatar"><span>TG</span><div class="avatar-ring"></div></div>
+        <h3 class="member-name">0xTigger</h3>
+        <span class="member-role">Team Lead / Pwn</span>
+        <div class="member-tags"><span class="tag sm">Binary Exploitation</span><span class="tag sm">Kernel</span></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar"><span>RV</span><div class="avatar-ring"></div></div>
+        <h3 class="member-name">r3verse</h3>
+        <span class="member-role">Reverse Engineering</span>
+        <div class="member-tags"><span class="tag sm">RE</span><span class="tag sm">Malware</span></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar"><span>CX</span><div class="avatar-ring"></div></div>
+        <h3 class="member-name">cr1ptx</h3>
+        <span class="member-role">Cryptography</span>
+        <div class="member-tags"><span class="tag sm">Crypto</span><span class="tag sm">Math</span></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar"><span>WX</span><div class="avatar-ring"></div></div>
+        <h3 class="member-name">w3bxpl0it</h3>
+        <span class="member-role">Web Exploitation</span>
+        <div class="member-tags"><span class="tag sm">Web</span><span class="tag sm">SSRF</span></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar"><span>GH</span><div class="avatar-ring"></div></div>
+        <h3 class="member-name">gh0stline</h3>
+        <span class="member-role">OSINT / Forensics</span>
+        <div class="member-tags"><span class="tag sm">OSINT</span><span class="tag sm">Stego</span></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar"><span>NX</span><div class="avatar-ring"></div></div>
+        <h3 class="member-name">nullx</h3>
+        <span class="member-role">Cloud / Infra</span>
+        <div class="member-tags"><span class="tag sm">Cloud</span><span class="tag sm">Container</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WRITEUPS PREVIEW -->
+<section id="writeups" class="section section-dark">
+  <div class="container">
+    <h2 class="section-title"><span class="accent">04.</span> Writeups</h2>
+    <div class="writeup-grid">
+
+      <a href="writeups/ret2libc-aslr-bypass.html" class="writeup-card">
+        <div class="writeup-meta">
+          <span class="writeup-cat cat-pwn">PWN</span>
+          <span class="writeup-date">Mar 2025</span>
+        </div>
+        <h3>ret2libc with ASLR bypass</h3>
+        <p>Full exploitation chain using format string leak to defeat ASLR, then ret2libc for shell.</p>
+        <span class="writeup-link">Read more &#8594;</span>
+      </a>
+
+
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="writeups/" class="btn btn-outline">View all writeups &#8594;</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container contact-container">
+    <h2 class="section-title"><span class="accent">05.</span> Contact</h2>
+    <p class="contact-sub">Want to collaborate, recruit, or just talk hacking? Reach out.</p>
+    <div class="contact-links">
+      <a href="#" class="contact-card"><span class="contact-icon">&#128279;</span><span>CTFtime</span></a>
+      <a href="#" class="contact-card"><span class="contact-icon">&#128038;</span><span>Twitter / X</span></a>
+      <a href="#" class="contact-card"><span class="contact-icon">&#128025;</span><span>GitHub</span></a>
+      <a href="#" class="contact-card"><span class="contact-icon">&#128172;</span><span>Discord</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p><span class="bracket">[</span>TGM<span class="accent">-CTF</span><span class="bracket">]</span> &mdash; <span class="accent">root@tgm-ctf:~#</span> _</p>
+  <p class="footer-sub">Breaking things since day one.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
